@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+torch
+transformers
+numpy
+openai-whisper
+aiofiles
+python-multipart
+librosa

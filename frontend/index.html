@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Audio Detector</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>AI Audio Detector</h1>
+    <p class="subtitle">Upload an MP3 file to check if it's AI-generated or human-made.</p>
+    <div id="dropZone" class="drop-zone">
+      <p>Drag and drop an MP3 file here, or click to select</p>
+      <input type="file" id="audioFile" accept=".mp3" style="display: none;">
+    </div>
+    <button onclick="detect()" id="detectBtn">Detect</button>
+    <div id="loading" class="loading" style="display: none;">
+      <p>Processing... Please wait.</p>
+      <div class="spinner"></div>
+    </div>
+    <div id="output"></div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
